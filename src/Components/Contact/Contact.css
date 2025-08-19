@@ -1,0 +1,136 @@
+/* src/components/Contact.css */
+
+@keyframes typewriter {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        border-color: transparent;
+    }
+
+    50% {
+        border-color: #38bdf8;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.contact {
+    background-color: #1e293b;
+    color: #f1f5f9;
+    padding: 4rem 2rem;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.typewriter-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid #38bdf8;
+    width: 0;
+    margin-bottom: 2rem;
+    color: #38bdf8;
+    animation: typewriter 2.5s steps(20, end) forwards, blink 0.75s step-end infinite;
+}
+
+.fade-in {
+    opacity: 0;
+    animation: fadeInUp 1s ease-out forwards;
+}
+
+.delay1 {
+    animation-delay: 2.5s;
+}
+
+.delay2 {
+    animation-delay: 3.5s;
+}
+
+.contact-info {
+    margin-top: 1rem;
+    font-size: 1.1rem;
+    color: #cbd5e1;
+}
+
+.contact-info a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.contact-form {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 0.75rem 1rem;
+    border-radius: 5px;
+    border: none;
+    font-size: 1rem;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    outline: none;
+    transition: box-shadow 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    box-shadow: 0 0 0 2px #38bdf8;
+}
+
+.btn {
+    background-color: #38bdf8;
+    color: #0f172a;
+    font-weight: bold;
+    padding: 0.75rem 1.25rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #0ea5e9;
+}
+
+@media (max-width: 768px) {
+    .typewriter-title {
+        font-size: 2rem;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        font-size: 0.95rem;
+    }
+
+    .contact-info {
+        font-size: 1rem;
+    }
+}
